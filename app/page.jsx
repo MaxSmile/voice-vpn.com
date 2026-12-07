@@ -1,6 +1,7 @@
 import Hero from "./_components/sections/Hero";
 import Stats from "./_components/sections/Stats";
 import Features from "./_components/sections/Features";
+import SecurityManifestoCallout from "./_components/sections/SecurityManifestoCallout";
 import Testimonials from "./_components/sections/Testimonials";
 import HowTo from "./_components/sections/HowTo";
 import CreditExplainer from "./_components/sections/CreditExplainer";
@@ -56,6 +57,7 @@ export default function Home() {
       <Hero />
       <Stats />
       <Features />
+      <SecurityManifestoCallout />
 
       <section id="how-it-works" className="py-20 bg-[var(--brand-dark)]/30">
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-6">

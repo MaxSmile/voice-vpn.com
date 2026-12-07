@@ -53,6 +53,7 @@ export default function Footer() {
                     <ul className="space-y-2 text-sm text-[var(--brand-gray)]">
                         <li><a href="https://vasilkoff.com/about-us" className="hover:text-[var(--brand-cyan)] transition-colors" target="_blank">About Vasilkoff</a></li>
                         <li><a href="https://vasilkoff.com/contact-us" className="hover:text-[var(--brand-cyan)] transition-colors" target="_blank">Contact</a></li>
+                        <li><Link href="/security-manifesto" className="hover:text-[var(--brand-cyan)] transition-colors">Security Manifesto</Link></li>
                         <li><Link href="/privacy" className="hover:text-[var(--brand-cyan)] transition-colors">Privacy</Link></li>
                         <li><a href="https://vasilkoff.com/privacy-policy" className="hover:text-[var(--brand-cyan)] transition-colors" target="_blank" rel="noopener noreferrer">Full Privacy Policy</a></li>
                     </ul>

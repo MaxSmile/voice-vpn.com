@@ -32,6 +32,7 @@ export default function Header() {
           <Link href="/" className="hover:text-white transition-colors">Home</Link>
           <Link href="/features" className="hover:text-white transition-colors">Features</Link>
           <Link href="/faq" className="hover:text-white transition-colors">FAQ</Link>
+          <Link href="/security-manifesto" className="hover:text-white transition-colors">Security</Link>
           <Link href="/privacy" className="hover:text-white transition-colors">Privacy</Link>
           <a href="/pad/voicevpn.xml" className="hover:text-white transition-colors">PAD</a>
         </div>
@@ -109,6 +110,13 @@ export default function Header() {
                   onClick={() => setIsOpen(false)}
                 >
                   Privacy
+                </Link>
+                <Link
+                  href="/security-manifesto"
+                  className="hover:text-white transition-colors"
+                  onClick={() => setIsOpen(false)}
+                >
+                  Security Manifesto
                 </Link>
                  <a
                     href="/pad/voicevpn.xml"
